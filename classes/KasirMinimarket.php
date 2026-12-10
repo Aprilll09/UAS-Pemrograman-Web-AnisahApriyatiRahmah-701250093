@@ -247,3 +247,4 @@ class KasirMinimarket
     }
 }
 // Commit ke-4: penanda perubahan kode OOP
+// Commit ke-5: penanda perubahan kode OOP
